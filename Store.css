@@ -1,0 +1,135 @@
+body{
+margin: 0;
+font-family: Arial;
+background-color: #f4fff4;
+}
+
+nav{
+background-color: darkgreen;
+padding: 15px;
+text-align: center;
+}
+
+nav a{
+color: white;
+text-decoration: none;
+margin: 15px;
+font-size: 18px;
+}
+
+.hero{
+text-align: center;
+padding: 80px;
+background-color: whitesmoke;
+color: darkgreen;
+}
+
+#main-title{
+font-size: 70px;
+letter-spacing: 5px;
+color: darkgreen;
+}
+
+button{
+background-color: darkgreen;
+color: white;
+border: none;
+padding: 12px 20px;
+border-radius: 10px;
+cursor: pointer;
+}
+
+button:hover{
+background-color: green;
+}
+
+.page-title{
+text-align: center;
+color: darkgreen;
+margin-top: 30px;
+}
+
+.about{
+text-align: center;
+padding: 80px;
+color:  darkgreen;
+}
+
+
+.products-container{
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 30px;
+padding: 30px;
+}
+
+.product-card{
+background-color: white;
+width: 250px;
+padding: 20px;
+border-radius: 20px;
+text-align: center;
+box-shadow: 0 0 10px lightgray;
+}
+
+.product-card img{
+width: 100%;
+height: 250px;
+object-fit: cover;
+border-radius: 15px;
+}
+
+
+.story-section{
+text-align: center;
+padding: 150px;
+color:  darkgreen;
+font-style: italic;
+}
+
+ul,ol{
+margin-left: 40px;
+font-size: 18px;
+}
+
+form{
+width: 400px;
+margin: auto;
+display: flex;
+flex-direction: column;
+gap: 15px;
+background-color: white;
+padding: 30px;
+border-radius: 20px;
+box-shadow: 0 0 10px lightgray;
+}
+
+input,textarea{
+padding: 10px;
+border-radius: 10px;
+border: 1px solid gray;
+}
+
+table{
+margin: auto;
+margin-top: 40px;
+border-collapse: collapse;
+width: 80%;
+background-color: white;
+}
+
+th,td{
+border: 1px solid darkgreen;
+padding: 15px;
+text-align: center;
+}
+
+th{
+background-color: darkgreen;
+color: white;
+}
+.video-section{
+text-align: center;
+padding: 50px;
+}

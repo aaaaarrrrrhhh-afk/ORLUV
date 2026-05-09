@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link rel="stylesheet" href="Store.css">
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="story.html">Our Story</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+<a href="team.html">Team Members</a>
+</nav>
+
+<h1 class="page-title">Contact Us</h1>
+
+<form onsubmit="sendMessage()">
+
+<label>Name:</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email:</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Phone:</label>
+<input type="tel" pattern="[0-9]{10}" placeholder="05XXXXXXXX">
+
+<label>Message:</label>
+<textarea placeholder="Write your message"></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
